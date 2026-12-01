@@ -110,10 +110,10 @@ body.m .guide{display:none}
 @keyframes clrfade{from{opacity:0}}
 .clr .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;animation:clrbg 2.4s .5s cubic-bezier(.2,.7,.2,1) both}
 @keyframes clrbg{from{transform:scale(1.06)}}
-.clr .run{position:absolute;left:24%;bottom:calc(var(--u)*-18px);width:calc(var(--u)*290px);margin-left:calc(var(--u)*-145px);transform-origin:50% 100%;animation:clrjump 1s 1.2s cubic-bezier(.3,.7,.4,1) both, clrbob 1.4s 2.3s ease-in-out infinite}
+.clr .run{position:absolute;left:22%;bottom:calc(var(--u)*16px);width:calc(var(--u)*250px);margin-left:calc(var(--u)*-125px);transform-origin:50% 100%;animation:clrjump 1s 1.2s cubic-bezier(.3,.7,.4,1) both, clrbob 1.4s 2.3s ease-in-out infinite}
 @keyframes clrjump{0%{transform:translateY(110%) scale(.9,1.1)}55%{transform:translateY(-14%) rotate(-4deg) scale(1)}78%{transform:translateY(2%) scale(1.06,.94)}100%{transform:translateY(0)}}
 @keyframes clrbob{50%{transform:translateY(calc(var(--u)*-8px))}}
-.clr .run img{width:100%;display:block;filter:drop-shadow(calc(var(--u)*6px) 0 0 #FDFDFD) drop-shadow(calc(var(--u)*-6px) 0 0 #FDFDFD) drop-shadow(0 calc(var(--u)*6px) 0 #FDFDFD) drop-shadow(0 calc(var(--u)*-6px) 0 #FDFDFD)}
+.clr .run img{width:100%;display:block;filter:drop-shadow(calc(var(--u)*7.0px) calc(var(--u)*0.0px) 0 #FDFDFD) drop-shadow(calc(var(--u)*-7.0px) calc(var(--u)*0.0px) 0 #FDFDFD) drop-shadow(calc(var(--u)*0.0px) calc(var(--u)*7.0px) 0 #FDFDFD) drop-shadow(calc(var(--u)*0.0px) calc(var(--u)*-7.0px) 0 #FDFDFD) drop-shadow(calc(var(--u)*5.0px) calc(var(--u)*5.0px) 0 #FDFDFD) drop-shadow(calc(var(--u)*-5.0px) calc(var(--u)*5.0px) 0 #FDFDFD) drop-shadow(calc(var(--u)*5.0px) calc(var(--u)*-5.0px) 0 #FDFDFD) drop-shadow(calc(var(--u)*-5.0px) calc(var(--u)*-5.0px) 0 #FDFDFD) drop-shadow(0 calc(var(--u)*6px) calc(var(--u)*4px) rgba(26,26,26,.28))}
 .clr .ht{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(rgba(26,26,26,.3) 30%,transparent 33%);background-size:calc(var(--u)*16px) calc(var(--u)*16px);-webkit-mask-image:radial-gradient(ellipse 72% 68% at 50% 42%,transparent 50%,#000 100%);mask-image:radial-gradient(ellipse 72% 68% at 50% 42%,transparent 50%,#000 100%);opacity:.5;animation:clrfade 1.2s .8s ease both}
 .clr .say{position:absolute;left:calc(24% + var(--u)*100px);bottom:calc(var(--u)*250px);margin:0;padding:calc(var(--u)*14px) calc(var(--u)*26px);border-radius:calc(var(--u)*28px);background:#FDFDFD;border:calc(var(--u)*3px) solid #1A1A1A;font-size:calc(var(--u)*44px);line-height:1.15;font-weight:900;letter-spacing:-0.03em;color:#1A1A1A;transform-origin:0 100%;animation:clrsay .45s 2.1s cubic-bezier(.3,1.4,.5,1) both}
 .clr .say::after{content:'';position:absolute;left:calc(var(--u)*22px);bottom:calc(var(--u)*-15px);width:calc(var(--u)*22px);height:calc(var(--u)*22px);background:#FDFDFD;border-right:calc(var(--u)*3px) solid #1A1A1A;border-bottom:calc(var(--u)*3px) solid #1A1A1A;transform:rotate(45deg) skew(10deg,10deg)}
@@ -140,6 +140,28 @@ body.m .guide{display:none}
 .clr .qi img{display:block;width:100%;height:100%}
 .clr .qt{display:none}
 @keyframes clrqr{from{opacity:0;transform:translateY(10px) scale(.85)}}
+
+.clr .appv{position:absolute;inset:0;z-index:30;background:rgba(14,14,22,.62);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);display:flex;align-items:center;justify-content:center;animation:avfade .25s ease both;cursor:default}
+.clr .abox{width:92%;background:#FDFDFD;border:calc(var(--u)*4px) solid #1A1A1A;border-radius:calc(var(--u)*30px);box-shadow:0 calc(var(--u)*8px) 0 #1A1A1A;padding:calc(var(--u)*20px) calc(var(--u)*24px) calc(var(--u)*24px);display:flex;flex-direction:column;gap:calc(var(--u)*16px);animation:avpop .45s cubic-bezier(.3,1.4,.5,1) both;color:#1A1A1A}
+.clr .ahd{display:flex;align-items:center;justify-content:space-between}
+.clr .aey{margin:0;font-family:"Press Start 2P",monospace;font-size:calc(var(--u)*13px);color:#5258EE;letter-spacing:.05em}
+.clr .att{margin:calc(var(--u)*6px) 0 0;font-size:calc(var(--u)*34px);font-weight:900;letter-spacing:-.03em;line-height:1.15}
+.clr .ax{width:calc(var(--u)*56px);height:calc(var(--u)*56px);border-radius:50%;border:calc(var(--u)*3px) solid #1A1A1A;background:#FDFDFD;font-size:calc(var(--u)*24px);font-weight:900;cursor:pointer;box-shadow:0 calc(var(--u)*4px) 0 #1A1A1A;color:#1A1A1A}
+.clr .ax:active{transform:translateY(calc(var(--u)*4px));box-shadow:none}
+.clr .abd{display:grid;grid-template-columns:minmax(0,1fr) calc(var(--u)*270px);gap:calc(var(--u)*22px);align-items:stretch}
+.clr .avid{position:relative;aspect-ratio:16/9;border:calc(var(--u)*3px) solid #1A1A1A;border-radius:calc(var(--u)*20px);overflow:hidden;background:#EDEDED}
+.clr .avid video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.clr .alive{position:absolute;left:calc(var(--u)*14px);top:calc(var(--u)*14px);padding:calc(var(--u)*6px) calc(var(--u)*14px);border-radius:999px;background:#1A1A1A;color:#C5F656;font-size:calc(var(--u)*17px);font-weight:800}
+.clr .aqr{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(var(--u)*8px);text-align:center;border-radius:calc(var(--u)*20px);background:#F1F9DD;border:calc(var(--u)*3px) solid #1A1A1A;padding:calc(var(--u)*16px)}
+.clr .aqi{width:calc(var(--u)*170px);height:calc(var(--u)*170px);padding:calc(var(--u)*10px);background:#fff;border:calc(var(--u)*3px) solid #1A1A1A;border-radius:calc(var(--u)*14px)}
+.clr .aqi img{width:100%;height:100%;display:block}
+.clr .aqh{margin:calc(var(--u)*4px) 0 0;font-size:calc(var(--u)*22px);font-weight:900}
+.clr .aqt{margin:0;font-size:calc(var(--u)*16px);line-height:1.35;color:#555}
+.clr .aag{margin-top:calc(var(--u)*6px);height:calc(var(--u)*50px);padding:0 calc(var(--u)*24px);border-radius:999px;border:calc(var(--u)*3px) solid #1A1A1A;background:#C5F656;box-shadow:0 calc(var(--u)*4px) 0 #1A1A1A;font-family:inherit;font-size:calc(var(--u)*19px);font-weight:900;cursor:pointer;color:#1A1A1A}
+.clr .aag:active{transform:translateY(calc(var(--u)*4px));box-shadow:none}
+@keyframes avfade{from{opacity:0}}
+@keyframes avpop{from{opacity:0;transform:translateY(calc(var(--u)*30px)) scale(.94)}}
+@media (prefers-reduced-motion:reduce){.clr .appv,.clr .abox{animation:none}}
 </style>
 </helmet>
 <div style="height: 100vh; min-height: 520px; overflow: hidden; display: flex; align-items: center; justify-content: center; font-family: 'Pretendard', system-ui, sans-serif; color: #1A1A1A; word-break: keep-all; background-color: #F4FBE3; background-image: radial-gradient(#C5F656 1.6px, transparent 2px); background-size: 22px 22px">
@@ -226,7 +248,7 @@ body.m .guide{display:none}
 <div style="position: absolute; left: 0; right: 0; top: 0; height: 40px; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; color: #FDFDFD; pointer-events: none" class="px"><span class="lf"><sc-for list="{{lifeDots}}" as="ld" hint-placeholder-count="3"><i class="{{ld.on}}"></i></sc-for></span><span style="font-size: 18px">{{pts}}</span><span style="font-size: 8px; color: #8A8794">B · HOME</span></div>
 <sc-if value="{{isReady}}" hint-placeholder-val="{{true}}"><p class="blink" style="position: absolute; left: 0; right: 0; top: 262px; margin: 0; text-align: center; font-size: 20px; font-weight: 800; color: #C5F656; pointer-events: none">화면을 클릭해 주세요!</p></sc-if>
 <sc-if value="{{isOver}}" hint-placeholder-val="{{false}}"><div style="position: absolute; inset: 0; background: rgba(11,11,16,.82); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; color: #FDFDFD"><p class="px" style="margin: 0; font-size: 26px; color: #FF8FE0">GAME OVER</p><p style="margin: 0; font-size: 17px; font-weight: 800">업무 {{score}}개를 부쉈어요</p><p class="blink" style="margin: 0; font-size: 15px; font-weight: 800; color: #C5F656">화면을 클릭하면 다시 시작 · B 홈</p></div></sc-if>
-<sc-if value="{{isClear}}" hint-placeholder-val="{{false}}"><div class="clr" style="--u: 0.72" onClick="{{launch}}"><img class="bg" src="../game-assets/img/211ad2de8a1d6a97bf00319fa3c2709c.jpg" alt="파란 하늘과 초록 언덕, 멀리 도시가 보이는 길"><span class="ht"></span><div class="run"><img src="../game-assets/img/cc5759815a6da28c3ab34851fae3faf6.png" alt="땡땡이 캐릭터가 신나게 뛰어나와요"></div><div class="ttl"><p class="ey">STAGE CLEAR</p><p class="cpill"><span style="animation-delay: 2.30s">이</span><span style="animation-delay: 2.38s">제</span><span class="sp"></span><span style="animation-delay: 2.50s">땡</span><span style="animation-delay: 2.58s">땡</span><span style="animation-delay: 2.66s">이</span><span class="sp"></span><span style="animation-delay: 2.78s">G</span><span style="animation-delay: 2.86s">O</span><span style="animation-delay: 2.94s">!</span></p></div><div class="qr"><p class="qh">QR 찍고 접속!</p><div class="qi"><img src="../game-assets/img/qr-ddaeng.svg" alt="땡땡이 앱 접속 QR 코드"></div><p class="qt">놀 사람 찾으러<br>땡땡이 치러 가요</p></div><div class="again"><button class="ag1" onClick="{{againBtn}}">↻ 다시 하기</button><button class="ag2" onClick="{{toMenu}}">홈으로</button></div></div></sc-if>
+<sc-if value="{{isClear}}" hint-placeholder-val="{{false}}"><div class="clr" style="--u: 0.72"><img class="bg" src="../game-assets/img/211ad2de8a1d6a97bf00319fa3c2709c.jpg" alt="파란 하늘과 초록 언덕, 멀리 도시가 보이는 길"><span class="ht"></span><div class="run"><img src="../game-assets/img/ddaeng-go-mascot.png" alt="땡땡이 캐릭터가 손을 번쩍 들고 뛰어나와요"></div><div class="ttl"><p class="ey">STAGE CLEAR</p><p class="cpill"><span style="animation-delay: 2.30s">이</span><span style="animation-delay: 2.38s">제</span><span class="sp"></span><span style="animation-delay: 2.50s">땡</span><span style="animation-delay: 2.58s">땡</span><span style="animation-delay: 2.66s">이</span><span class="sp"></span><span style="animation-delay: 2.78s">G</span><span style="animation-delay: 2.86s">O</span><span style="animation-delay: 2.94s">!</span></p></div><div class="again"><button class="ag1" onClick="{{againBtn}}">↻ 다시 하기</button><button class="ag2" onClick="{{openApp}}">📱 어플 보기</button></div><sc-if value="{{isAppV}}" hint-placeholder-val="{{false}}"><div class="appv" onClick="{{closeApp}}"><div class="abox" onClick="{{stop}}"><div class="ahd"><div><p class="aey">APP PREVIEW</p><p class="att">땡땡이 앱 미리보기</p></div><button class="ax" onClick="{{closeApp}}" aria-label="닫기">✕</button></div><div class="abd"><div class="avid"><video src="../game-assets/video/app-guide.mp4" autoplay muted loop playsinline preload="auto" aria-label="QR을 찍고 홈 화면에 앱을 추가하는 방법 영상"></video><span class="alive">● 설치 방법</span></div><div class="aqr"><div class="aqi"><img src="../game-assets/img/qr-ddaeng.svg" alt="땡땡이 앱 접속 QR 코드"></div><p class="aqh">QR 찍고 바로 접속!</p><p class="aqt">홈 화면에 추가하면<br>앱처럼 쓸 수 있어요</p><button class="aag" onClick="{{againBtn}}">↻ 다시 하기</button></div></div></div></div></sc-if></div></div></sc-if>
 </div>
 </sc-if>
 
@@ -333,7 +355,7 @@ class Component extends DCLogic {
     else if(m==='view'){ this.step(1); }
     else if(m==='game'){ /* 게임은 화면 클릭으로만 시작 */ }
   }
-  B(){ this.press('bDown'); var m=this.state.mode; if(m==='view'||m==='game'){ this.setState({mode:'home',sel:m==='game'?1:0}); this.beep(392,0.08); this.beep(330,0.1,'square',0.08); } }
+  B(){ this.press('bDown'); if(this.state.appv&&this.state.status==='clear'){ this.setState({appv:false}); this.beep(440,0.05); return; } var m=this.state.mode; if(m==='view'||m==='game'){ this.setState({mode:'home',sel:m==='game'?1:0}); this.beep(392,0.08); this.beep(330,0.1,'square',0.08); } }
   initGame(){
     var cv=this.cv, dpr=Math.min(window.devicePixelRatio||1,2);
     cv.width=GW*dpr; cv.height=GH*dpr;
@@ -370,7 +392,7 @@ class Component extends DCLogic {
     this.ball={x:GW/2,y:0,r:14,vx:0,vy:0,stuck:true,sq:0};
   }
   serve(){ var b=this.ball; if(!b.stuck) return; var dir=Math.random()<0.5?-1:1; b.vx=dir*(3+Math.random()*2); b.vy=-7.2; b.stuck=false; if(this.state.status!=='playing') this.setState({status:'playing'}); }
-  restart(){ this.resetBoard(); this.setState({score:0,lives:3,status:'ready'}); if(this.cv) this.cv.focus(); }
+  restart(){ this.resetBoard(); this.setState({score:0,lives:3,status:'ready',appv:false}); if(this.cv) this.cv.focus(); }
   update(f){
     var p=this.pad, b=this.ball, st=this.state.status;
     if(this.joy) p.tx=p.x+this.joy*70;
@@ -473,9 +495,13 @@ class Component extends DCLogic {
       setCanvas:this.setCanvas, score:s.score, total:TOTAL, livesTxt:'●●●'.slice(0,s.lives)+'○○○'.slice(0,3-s.lives),
       pts:('0000'+s.score*50).slice(-5), lifeDots:[0,1,2].map(function(i){ return {on:i<s.lives?'on':''}; }),
       isReady:s.status==='ready', isOver:s.status==='over', toMenu:function(e){ if(e&&e.stopPropagation) e.stopPropagation(); self.B(); },
-      isClear:s.status==='clear',
+      isClear:s.status==='clear', isAppV:s.status==='clear'&&!!s.appv,
+      stop:function(e){ if(e&&e.stopPropagation) e.stopPropagation(); },
+      openApp:function(e){ if(e&&e.stopPropagation) e.stopPropagation(); self.setState({appv:true}); self.beep(660,0.05); self.beep(880,0.07,'square',0.06); },
+      closeApp:function(e){ if(e&&e.stopPropagation) e.stopPropagation(); self.setState({appv:false}); self.beep(440,0.05); },
+      againBtn:function(e){ if(e&&e.stopPropagation) e.stopPropagation(); self.restart(); },
       aim:function(e){ if(!self.pad) return; var r=e.currentTarget.getBoundingClientRect(); self.pad.tx=(e.clientX-r.left)/r.width*GW; },
-      launch:function(){ var t=self.state.status; if(t==='ready') self.serve(); else if(t==='over'||t==='clear') self.restart(); },
+      launch:function(){ var t=self.state.status; if(t==='ready') self.serve(); else if(t==='over') self.restart(); },
       key:function(){}
     };
   }
